@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/feed/feed",
+    "pages/diaper/diaper"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTitleText": "安安宝宝成长记录",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f8f8f8",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FF69B4",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "记录",
+        "iconPath": "images/home.jpg",
+        "selectedIconPath": "images/home-active.jpg"
+      },
+      {
+        "pagePath": "pages/feed/feed",
+        "text": "配方奶",
+        "iconPath": "images/bottle.jpg",
+        "selectedIconPath": "images/bottle-active.jpg"
+      },
+      {
+        "pagePath": "pages/diaper/diaper",
+        "text": "换尿布",
+        "iconPath": "images/diaper.jpg",
+        "selectedIconPath": "images/diaper-active.jpg"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
